@@ -2,10 +2,23 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>观星者日志</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <h1>观星者日志</h1>
-    <p>我收藏的仓库日志。</p>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">STARRED REPOSITORIES</p>
+        <h1>观星者日志</h1>
+        <p class="intro">我收藏的仓库日志。</p>
+      </header>
+      <section aria-labelledby="repositories-heading">
+        <h2 id="repositories-heading">最近收藏</h2>
+        <p id="status" class="status" role="status" aria-live="polite">正在加载收藏记录…</p>
+        <ul id="repositories" class="repository-list"></ul>
+      </section>
+    </main>
   </body>
 </html>

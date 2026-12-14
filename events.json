@@ -1,0 +1,23 @@
+[
+  {
+    "name": "sindresorhus/awesome",
+    "description": "A curated list of awesome lists.",
+    "url": "https://github.com/sindresorhus/awesome",
+    "language": "Markdown",
+    "starredAt": "2025-03-12"
+  },
+  {
+    "name": "vercel/next.js",
+    "description": "The React framework for the web.",
+    "url": "https://github.com/vercel/next.js",
+    "language": "JavaScript",
+    "starredAt": "2025-02-26"
+  },
+  {
+    "name": "astral-sh/uv",
+    "description": "An extremely fast Python package and project manager.",
+    "url": "https://github.com/astral-sh/uv",
+    "language": "Rust",
+    "starredAt": "2025-01-18"
+  }
+]
